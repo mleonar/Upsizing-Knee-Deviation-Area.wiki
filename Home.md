@@ -6,4 +6,5 @@ Two years ago, a summer student, Thu, created a code that analyzed the deviation
  - Main2 (the main function that the user will run) 
  - cropdata2new (function called during Main2 to crop the articular surfaces)
  - TKA_Area (function called during Main2 to calculate the deviation area)
+
 Each script has a page explaining how the various functions within them that work to create the results the user would see. Hopefully this can help!
