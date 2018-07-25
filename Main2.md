@@ -6,11 +6,11 @@ Line 1-3: clears the workspace and command window
 
 Line 4-6: lets user open the folder with the .csv files they want to use and select the Master Demographic Excel Sheet with all of the insert demographic information
 
-Line 8-12: Opens up the folder and assigns all the .csv files to their Bio ID#, which is considered their name (variables **names**). The variable** dat** 
+Line 8-12: Opens up the folder and assigns all the .csv files to their Bio ID#, which is considered their name (variables **names**). The variable ** dat** 
 
-Line 14-15: Takes the data in the Master Demographic Excel Sheet and splits the data into **num**, **txt** and **raw **variables that will be called on later in the code.
+Line 14-15: Takes the data in the Master Demographic Excel Sheet and splits the data into **num**, **txt** and **raw ** variables that will be called on later in the code.
 
-Line 16-18: This for loop runs for all the ____ in**raw**. This turns raw into a string that can later on be manipulated. 
+Line 16-18: This for loop runs for all the ____ in **raw**. This turns raw into a string that can later on be manipulated. 
 
 Line 19: The variable **v** is defined by this specific matrix and will be used to set the axis parameters for plotting.
 
