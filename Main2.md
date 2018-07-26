@@ -43,15 +43,23 @@ Line 26-214: For loop that runs through each of the inserts
 
     121-125: Using flag variable to call the points on the left side, these points run through the two functions to get 
              outputs listed in the functions (outputs will be described in the wiki for cropdata2new and TKA_Area)
+    
     126-136: Repeats the same thing for the points on the right side.
+
     138-155: Plots the entire deviation map of the original isolated surface and saves to the folder
+
     158-165: Creates new thresholded data set for **x** **y** and **dev** by only keeping the points the points that are 
              less than -0.08. These new variables are **xnew** **ynew** and **devnew**
-    166-168:
-    169-171: Declares the minimum deviation from devnew and the x and y coordinates of this point
-    172-190: plots the thresholded points for the left and right articular surfaces with the LOI as the title
+
+    166-168: If there are less than 10 x coordinates in the thresholded **xnew**, then use the original **xnew**
+
+    169-171: Declares the minimum deviation from **devnew** and the x and y coordinates of this point
+
+    172-190: Plots the thresholded points for the left and right articular surfaces with the LOI as the title
+
     193-212: Tells the user what each column in the output excel file is by the name of the variables(described in 
              cropdata2new and TKA_Area)
+
 Line 215: Writes an excel sheet with all of the data outputs created in this code
 
 Variables:
@@ -62,11 +70,11 @@ Variables:
 
 **v** = predetermined axis parameters 
 
-num
+**num**= Bio ID #s from the Master Demographic Excel
 
-txt
+**txt**= The headers for the columns in the Master Demographic Excel
 
-raw
+**raw**= The information for all of the inserts in the Master Demographic Excel
 
 **datasort** = the data set that includes the x y z components of the pristine model and deviations of the each point in the insert
 
